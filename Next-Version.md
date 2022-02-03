@@ -1,5 +1,5 @@
 Next version will contain:
-Cyclic harvester custom recipe, 
-tiny progressions pickaxe staging, 
-Appleskin, and
-JER.
+* Cyclic harvester custom recipe, 
+* Tiny progressions pickaxe staging, 
+* Appleskin, and
+* JER.
