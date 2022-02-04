@@ -1,4 +1,4 @@
 Next version will contain:
-* Unsure right now
+* Wildfire Core recipe edit
 
-Will release: In the future
+ETA: Feb. 5
