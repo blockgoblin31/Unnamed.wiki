@@ -3,3 +3,5 @@ This is things that are on the agenda, but won't make it into the next update. C
 * Diamond wand as early reward
 * Add and stage Immersive Petroleum
 * Add and stage Simply Jetpacks
+
+All are coming in Beta 2
