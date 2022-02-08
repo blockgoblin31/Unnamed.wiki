@@ -4,3 +4,4 @@ Next version will contain:
 * Add and stage Simply Jetpacks
 
 ETA: Feb. 10
+No new patches until Beta 2 is out, unless something really gamebreaking is discovered.
