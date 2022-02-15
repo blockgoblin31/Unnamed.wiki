@@ -4,5 +4,8 @@ Next version will contain:
 * Add and stage Simply Jetpacks
 * Add and stage Immersive Petroleum
 
-ETA: Feb. 11
+ETA: Feb. 14 or later
+
 No new patches until Beta 2 is out, unless something really gamebreaking is discovered.
+
+This update is taking so long because I really don't like working on the quests. When I do a full rework, I might just swich quest mods.
