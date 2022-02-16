@@ -3,6 +3,7 @@ Next version will contain:
 * Diamond wand as early reward
 * Add and stage Simply Jetpacks
 * Add and stage Immersive Petroleum
+* make transmytation table later
 
 ETA: Feb. 14 or later
 
