@@ -5,7 +5,7 @@ Next version will contain:
 * Add and stage Immersive Petroleum
 * make transmutation table later
 
-ETA: Feb. 14 or later
+ETA: 2022
 
 No new patches until Beta 2 is out, unless something really gamebreaking is discovered.
 
